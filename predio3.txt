@@ -1,0 +1,21 @@
+8
+Cozinha 0 8 3
+Hall 0 34 3
+Reuniao 0 34 12
+Escada 0 56 12
+Banheiro 0 18 9
+Estoque 0 38 19
+SaidaA 1 62 3
+SaidaB 1 84 12
+8
+0 1 1
+1 6 2
+1 2 1
+2 3 2
+3 7 3
+1 4 1
+4 5 2
+5 3 2
+1
+5
+0
